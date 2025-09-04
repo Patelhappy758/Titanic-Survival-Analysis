@@ -35,8 +35,8 @@
     </a>
   </p>
   <ol>
-    <li>Download <code>train.csv</code> and <code>test.csv</code> from Kaggle</li>
-    <li>Place them in your project folder</li>
+    <li>Download <code>train.csv</code> from Kaggle</li>
+    <li>Place it in your project folder</li>
     <li>Update paths if running in Jupyter Notebook</li>
   </ol>
 
